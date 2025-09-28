@@ -1,0 +1,75 @@
+:root { --max:1100px; --accent:#111827; }
+* { 
+    box-sizing:border-box;
+ }
+body 
+{ font-family:Arial, sans-serif; 
+    margin:0; 
+    color:#111827; 
+    background:#fff;
+}
+.container { 
+    max-width:var(--max); 
+    margin:0 auto; 
+    padding:24px; 
+}
+.site-header { 
+    border-bottom:1px solid #e6e6e6; 
+    background:#fafafa; 
+}
+.site-header .container { 
+    display:flex; 
+    align-items:center; 
+    justify-content:space-between; 
+}
+.logo { 
+    margin:0; 
+    font-size:20px; 
+    font-weight:700; 
+}
+.nav a { 
+    margin-left:18px; 
+    text-decoration:none; 
+    color:#374151; 
+}
+.hero { 
+    padding:36px; 
+    border-radius:8px; 
+    background:#f8fafc; 
+    margin:20px 0; 
+}
+.btn { 
+    display:inline-block; 
+    padding:10px 16px; 
+    border-radius:6px; background:#111827; 
+    color:#fff; 
+    text-decoration:none; 
+}
+.posts-grid { 
+    display:grid; 
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); 
+    gap:18px; 
+}
+.post { 
+    border:1px solid #ddd; 
+    border-radius:8px; padding:14px; 
+    background:#fff; 
+}
+.thumb { 
+    background:#eee; 
+    height:150px; display:flex; 
+    align-items:center; 
+    justify-content:center;
+    border-radius:6px; 
+    margin-bottom:10px; 
+}
+.read { 
+    color:#6366f1; 
+    text-decoration:none; 
+}
+.site-footer { 
+    padding:18px; 
+    text-align:center; color:#6b7280; 
+    border-top:1px solid #f1f1f1; 
+    margin-top:28px; 
+}
